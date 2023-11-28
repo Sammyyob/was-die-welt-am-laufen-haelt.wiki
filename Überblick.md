@@ -1,2 +1,2 @@
 # Inhaltsverzeichnis
-[[Inhaltsverzeichnis|inh]]
+[[inh|Inhaltsverzeichnis]]
