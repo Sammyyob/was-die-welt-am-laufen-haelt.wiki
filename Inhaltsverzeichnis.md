@@ -1,2 +1,4 @@
 # Inhaltsverzeichnis
-[[inh|Inhaltsverzeichnis]]
+## [[Übersicht|Home]]
+## [[Inhaltsverzeichnis|Inhaltsverzeichnis]]
+## [[|]]
