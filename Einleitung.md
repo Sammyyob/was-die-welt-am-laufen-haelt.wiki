@@ -1,0 +1,3 @@
+# Disclaimer
+Diese Welt hat eine Hintergrundgeschichte und eine Zukunft, dennoch muss davon ausgegangen werden, dass jede Information immer zu einer einzigen Gegenwart korrekt ist und dann veraltet. Zwar will ich mich nicht auf eine einzige Gegenwart festlegen, muss aber für ein funktionierendes Wiki eine Basis, ein "Ground Truth" schaffen. Von dieser hängen dann Vergangenheit und Zukunft als Veränderung ab und werden darüber dann auch als solche definiert.  
+So schlecht, wie es sich zunächst anhört, ist das gar nicht, denn dadurch wird es mir ermöglicht Informationen zu verbergen oder an Details zu sparen. Diese können dann später als Mehrwert später über Kurzgeschichten oder Erweiterungen definiert werden.
